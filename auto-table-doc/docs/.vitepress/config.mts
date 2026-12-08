@@ -146,6 +146,7 @@ export default withMermaid(defineConfig({
                         {text: 'SQLite', link: '/数据库适配/SQLite'},
                         {text: 'Doris', link: '/数据库适配/Doris'},
                         {text: 'YashanDB', link: '/数据库适配/YashanDB'},
+                        {text: 'OceanBase（Oracle 模式）', link: '/数据库适配/OceanBase'},
                     ]
                 }
             ],
